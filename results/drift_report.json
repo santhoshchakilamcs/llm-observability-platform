@@ -1,0 +1,148 @@
+{
+  "baseline_n": 12,
+  "current_n": 12,
+  "prompt_tokens": {
+    "psi": {
+      "psi": 7.7588,
+      "verdict": "significant shift",
+      "bins": [
+        {
+          "bin": 0,
+          "expected_pct": 0.0833,
+          "actual_pct": 0.0001,
+          "psi_contribution": 0.5598
+        },
+        {
+          "bin": 1,
+          "expected_pct": 0.1667,
+          "actual_pct": 0.0001,
+          "psi_contribution": 1.2357
+        },
+        {
+          "bin": 2,
+          "expected_pct": 0.0001,
+          "actual_pct": 0.0001,
+          "psi_contribution": 0.0
+        },
+        {
+          "bin": 3,
+          "expected_pct": 0.25,
+          "actual_pct": 0.0001,
+          "psi_contribution": 1.9552
+        },
+        {
+          "bin": 4,
+          "expected_pct": 0.0001,
+          "actual_pct": 0.0001,
+          "psi_contribution": 0.0
+        },
+        {
+          "bin": 5,
+          "expected_pct": 0.25,
+          "actual_pct": 0.0001,
+          "psi_contribution": 1.9552
+        },
+        {
+          "bin": 6,
+          "expected_pct": 0.0833,
+          "actual_pct": 0.0001,
+          "psi_contribution": 0.5598
+        },
+        {
+          "bin": 7,
+          "expected_pct": 0.1667,
+          "actual_pct": 1.0,
+          "psi_contribution": 1.4931
+        }
+      ]
+    },
+    "ks": {
+      "statistic": 1.0,
+      "p_value": 1e-06,
+      "significant": true
+    },
+    "baseline_mean": 34.42,
+    "current_mean": 112.42
+  },
+  "completion_tokens": {
+    "psi": {
+      "psi": 5.9307,
+      "verdict": "significant shift",
+      "bins": [
+        {
+          "bin": 0,
+          "expected_pct": 0.1667,
+          "actual_pct": 0.0833,
+          "psi_contribution": 0.0578
+        },
+        {
+          "bin": 1,
+          "expected_pct": 0.0001,
+          "actual_pct": 0.0001,
+          "psi_contribution": 0.0
+        },
+        {
+          "bin": 2,
+          "expected_pct": 0.1667,
+          "actual_pct": 0.0001,
+          "psi_contribution": 1.2357
+        },
+        {
+          "bin": 3,
+          "expected_pct": 0.0833,
+          "actual_pct": 0.0001,
+          "psi_contribution": 0.5598
+        },
+        {
+          "bin": 4,
+          "expected_pct": 0.0833,
+          "actual_pct": 0.0001,
+          "psi_contribution": 0.5598
+        },
+        {
+          "bin": 5,
+          "expected_pct": 0.0833,
+          "actual_pct": 0.0001,
+          "psi_contribution": 0.5598
+        },
+        {
+          "bin": 6,
+          "expected_pct": 0.0833,
+          "actual_pct": 0.0001,
+          "psi_contribution": 0.5598
+        },
+        {
+          "bin": 7,
+          "expected_pct": 0.0833,
+          "actual_pct": 0.0001,
+          "psi_contribution": 0.5598
+        },
+        {
+          "bin": 8,
+          "expected_pct": 0.0833,
+          "actual_pct": 0.0001,
+          "psi_contribution": 0.5598
+        },
+        {
+          "bin": 9,
+          "expected_pct": 0.1667,
+          "actual_pct": 0.9167,
+          "psi_contribution": 1.2786
+        }
+      ]
+    },
+    "ks": {
+      "statistic": 0.8333,
+      "p_value": 0.000204,
+      "significant": true
+    },
+    "baseline_mean": 21.92,
+    "current_mean": 70.5
+  },
+  "embedding_centroid": {
+    "cosine_similarity": 0.3282,
+    "cosine_distance": 0.6718,
+    "baseline_n": 12,
+    "current_n": 12
+  }
+}

@@ -1,0 +1,17 @@
+# llm-observability-platform
+#
+# Install torch from the CPU index first (it is large; the CPU wheel is
+# what this project uses), then the rest:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+torch>=2.0
+transformers>=4.40
+sentence-transformers>=2.5
+opentelemetry-sdk>=1.28
+opentelemetry-exporter-otlp>=1.28
+prometheus_client>=0.20
+scipy>=1.11
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+pytest>=7.0

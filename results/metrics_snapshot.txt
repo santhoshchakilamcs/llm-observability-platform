@@ -1,0 +1,51 @@
+# HELP llm_requests_total Total LLM calls by model and status.
+# TYPE llm_requests_total counter
+llm_requests_total{model="Qwen/Qwen2.5-0.5B-Instruct",status="ok"} 36.0
+# HELP llm_requests_created Total LLM calls by model and status.
+# TYPE llm_requests_created gauge
+llm_requests_created{model="Qwen/Qwen2.5-0.5B-Instruct",status="ok"} 1.796367980433793e+09
+# HELP llm_request_latency_seconds LLM call latency in seconds.
+# TYPE llm_request_latency_seconds histogram
+llm_request_latency_seconds_bucket{le="0.1",model="Qwen/Qwen2.5-0.5B-Instruct"} 0.0
+llm_request_latency_seconds_bucket{le="0.25",model="Qwen/Qwen2.5-0.5B-Instruct"} 0.0
+llm_request_latency_seconds_bucket{le="0.5",model="Qwen/Qwen2.5-0.5B-Instruct"} 0.0
+llm_request_latency_seconds_bucket{le="1.0",model="Qwen/Qwen2.5-0.5B-Instruct"} 0.0
+llm_request_latency_seconds_bucket{le="2.0",model="Qwen/Qwen2.5-0.5B-Instruct"} 0.0
+llm_request_latency_seconds_bucket{le="5.0",model="Qwen/Qwen2.5-0.5B-Instruct"} 11.0
+llm_request_latency_seconds_bucket{le="10.0",model="Qwen/Qwen2.5-0.5B-Instruct"} 24.0
+llm_request_latency_seconds_bucket{le="30.0",model="Qwen/Qwen2.5-0.5B-Instruct"} 36.0
+llm_request_latency_seconds_bucket{le="60.0",model="Qwen/Qwen2.5-0.5B-Instruct"} 36.0
+llm_request_latency_seconds_bucket{le="120.0",model="Qwen/Qwen2.5-0.5B-Instruct"} 36.0
+llm_request_latency_seconds_bucket{le="300.0",model="Qwen/Qwen2.5-0.5B-Instruct"} 36.0
+llm_request_latency_seconds_bucket{le="+Inf",model="Qwen/Qwen2.5-0.5B-Instruct"} 36.0
+llm_request_latency_seconds_count{model="Qwen/Qwen2.5-0.5B-Instruct"} 36.0
+llm_request_latency_seconds_sum{model="Qwen/Qwen2.5-0.5B-Instruct"} 312.0912568189997
+# HELP llm_request_latency_seconds_created LLM call latency in seconds.
+# TYPE llm_request_latency_seconds_created gauge
+llm_request_latency_seconds_created{model="Qwen/Qwen2.5-0.5B-Instruct"} 1.7963679804338436e+09
+# HELP llm_errors_total Failed LLM calls by model and error type.
+# TYPE llm_errors_total counter
+# HELP llm_tokens_total Tokens processed by model and direction (input/output).
+# TYPE llm_tokens_total counter
+llm_tokens_total{direction="input",model="Qwen/Qwen2.5-0.5B-Instruct"} 3326.0
+llm_tokens_total{direction="output",model="Qwen/Qwen2.5-0.5B-Instruct"} 1478.0
+# HELP llm_tokens_created Tokens processed by model and direction (input/output).
+# TYPE llm_tokens_created gauge
+llm_tokens_created{direction="input",model="Qwen/Qwen2.5-0.5B-Instruct"} 1.7963679804339404e+09
+llm_tokens_created{direction="output",model="Qwen/Qwen2.5-0.5B-Instruct"} 1.796367980433959e+09
+# HELP llm_judge_score LLM-as-a-judge scores (0 = wrong, 1 = right).
+# TYPE llm_judge_score histogram
+llm_judge_score_bucket{le="0.25",model="Qwen/Qwen2.5-0.5B-Instruct"} 2.0
+llm_judge_score_bucket{le="0.5",model="Qwen/Qwen2.5-0.5B-Instruct"} 2.0
+llm_judge_score_bucket{le="0.75",model="Qwen/Qwen2.5-0.5B-Instruct"} 2.0
+llm_judge_score_bucket{le="1.0",model="Qwen/Qwen2.5-0.5B-Instruct"} 12.0
+llm_judge_score_bucket{le="+Inf",model="Qwen/Qwen2.5-0.5B-Instruct"} 12.0
+llm_judge_score_count{model="Qwen/Qwen2.5-0.5B-Instruct"} 12.0
+llm_judge_score_sum{model="Qwen/Qwen2.5-0.5B-Instruct"} 10.0
+# HELP llm_judge_score_created LLM-as-a-judge scores (0 = wrong, 1 = right).
+# TYPE llm_judge_score_created gauge
+llm_judge_score_created{model="Qwen/Qwen2.5-0.5B-Instruct"} 1.7963679861419342e+09
+# HELP llm_drift_psi Population Stability Index between baseline and current windows.
+# TYPE llm_drift_psi gauge
+llm_drift_psi{feature="prompt_tokens"} 7.7588
+llm_drift_psi{feature="completion_tokens"} 5.9307
